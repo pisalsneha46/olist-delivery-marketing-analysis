@@ -52,8 +52,3 @@ The raw CSVs are not included. Download them and unzip into `olist/`.
     pip install pandas numpy scipy statsmodels matplotlib
     python src/olist_first_pass.py olist results
     python src/olist_regression_text.py olist results2
-
-## AI use
-AI helped generate the descriptive and text-analysis code. The code
-was reviewed and run by the authors, who ran the regressions and
-verified the findings.
